@@ -1,63 +1,74 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Prasanna+Pratap+Singh;Full+Stack+Developer;DevOps+Enthusiast;Cloud+Native+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Prasanna+Pratap+Singh;Backend+Engineer+%26+DevOps;Distributed+Systems+Architect;Cloud+Native+Infrastructure+Builder" alt="Typing SVG" />
   
   <br/>
   
+  <a href="https://labnode.space" target="_blank">
+    <img src="https://img.shields.io/badge/Production_System-Remora_AI_Memory-09090b?style=for-the-badge&logoColor=white" alt="Remora" />
+  </a>
   <a href="https://www.prasannapratap.site" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-prasannapratap.site-3B82F6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-prasannapratap.site-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://x.com/pratap_prasanna" target="_blank">
+    <img src="https://img.shields.io/badge/X-Follow%20%40pratap__prasanna-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
   </a>
 </div>
 
 <br/>
 
-## 💫 About Me
+## About Me
 
-<div align="center">
-  <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="350" alt="Full Stack Developer at Work" />
-</div>
+I am a **Backend Engineer and DevOps Architect** specializing in distributed systems, asynchronous event pipelines, and cloud-native infrastructure. My work centers on building fault-tolerant backend architectures, optimizing database execution paths, and provisioning scalable cloud environments on AWS.
 
-I'm a passionate **Full Stack Developer** and **DevOps Engineer** who thrives on building scalable, production-ready systems. From crafting elegant backend architectures to deploying containerized microservices, I love the entire spectrum of modern software engineering.
+Currently, I am building **[Remora](https://labnode.space)**, a dedicated memory engine for autonomous AI agents designed to handle fact extraction, temporal conflict resolution, and sub-50ms vector retrieval at scale.
 
-🌐 Check out my portfolio: **[prasannapratap.site](https://www.prasannapratap.site)**
+Portfolio: **[prasannapratap.site](https://www.prasannapratap.site)** | Product: **[labnode.space](https://labnode.space)**
 
-### 🎯 What Drives Me
-- 🏗️ Designing **distributed systems** that scale gracefully
-- 🐳 Building **containerized** applications with Docker & Kubernetes
-- ☁️ Deploying **cloud-native** architectures on AWS
-- 🤖 Exploring the intersection of **AI and development workflows**
-- 🌍 Contributing to **open-source** and learning in public
-
-<br clear="right"/>
+### Core Competencies
+- Designing fault-tolerant, high-throughput backend services and REST APIs
+- Implementing low-latency vector search using PostgreSQL (pgvector) and Redis caching layers
+- Architecting asynchronous job processing and task queues with BullMQ and Redis
+- Container orchestration and deployment pipelines using Docker, Kubernetes, and AWS (EC2, ECS)
+- Infrastructure automation, CI/CD pipelines with GitHub Actions, and reverse proxy management with Nginx
 
 <br/>
 
-## 🚀 Current Projects
+## Production Projects
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center">
-        Scalable LMS with HLS Streaming
+        Remora: Persistent Memory Engine for AI Agents
       </h3>
       <div align="center">
-        <p>A highly scalable Learning Management System featuring HTTP Live Streaming (HLS) and real-time video transcoding for seamless content delivery</p>
+        <p>A distributed memory infrastructure engine for autonomous AI agents. Extracts atomic facts, resolves temporal state invalidation, and delivers sub-50ms semantic recall across models and sessions.</p>
         <p>
-          <img src="https://img.shields.io/badge/status-in%20development-blue?style=flat-square" />
-          <img src="https://img.shields.io/badge/stack-Microservices%20%7C%20HLS-purple?style=flat-square" />
-          <img src="https://img.shields.io/badge/deployed-Docker%20%7C%20K8s-2496ED?style=flat-square&logo=docker" />
+          <a href="https://labnode.space" target="_blank">
+            <img src="https://img.shields.io/badge/Console-labnode.space-09090b?style=flat-square&logo=google-chrome" />
+          </a>
+          <a href="https://labnode.space/docs" target="_blank">
+            <img src="https://img.shields.io/badge/API_Docs-Interactive-2563EB?style=flat-square" />
+          </a>
+          <br/>
+          <img src="https://img.shields.io/badge/Status-Live_Production-059669?style=flat-square" />
+          <img src="https://img.shields.io/badge/Data-pgvector_%7C_Redis_%7C_BullMQ-4F46E5?style=flat-square" />
+          <img src="https://img.shields.io/badge/Stack-Bun_%7C_TypeScript_%7C_Python-1D4ED8?style=flat-square" />
         </p>
       </div>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center">
-        AI-Powered Microservices Platform
+        Distributed LMS and HLS Video Transcoding Pipeline
       </h3>
       <div align="center">
-        <p>Empowering developers to build full-stack applications through intelligent automation</p>
+        <p>A scalable media delivery backend featuring asynchronous video transcoding via FFmpeg, HTTP Live Streaming (HLS) chunk distribution, and containerized microservices orchestration.</p>
         <p>
-          <img src="https://img.shields.io/badge/status-alpha%20testing-green?style=flat-square" />
-          <img src="https://img.shields.io/badge/stack-AI%20%2B%20Cloud-orange?style=flat-square" />
-          <img src="https://img.shields.io/badge/deployed-AWS%20%7C%20ECS-FF9900?style=flat-square&logo=amazon-aws" />
+          <img src="https://img.shields.io/badge/Status-Active-2563EB?style=flat-square" />
+          <img src="https://img.shields.io/badge/Processing-FFmpeg_%7C_HLS-DC2626?style=flat-square" />
+          <br/>
+          <img src="https://img.shields.io/badge/Backend-Node.js_%7C_Microservices-059669?style=flat-square" />
+          <img src="https://img.shields.io/badge/Infra-Docker_%7C_K8s_%7C_AWS-0284C7?style=flat-square&logo=docker" />
         </p>
       </div>
     </td>
@@ -66,80 +77,80 @@ I'm a passionate **Full Stack Developer** and **DevOps Engineer** who thrives on
 
 <br/>
 
-## 🛠️ Tech Stack
+## Technical Stack
 
-### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### Languages and Runtimes
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### Backend & Database
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-### DevOps & Cloud
+### Databases, Vectors and Message Queues
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-Embeddings-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-Message_Queue-D97706?style=for-the-badge)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### DevOps, Cloud and Infrastructure
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### Tools & Platforms
+### Frameworks and Tools
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
 
 <br/>
 
-## 📊 Contribution Stats
-
-<!-- Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasannaPratapSingh&theme=react-dark&hide_border=true&area=true&custom_title=📈%20Contribution%20Activity%20Graph&radius=16" width="95%" alt="Activity Graph" />
-</div>
-
-<br/>
-
-## 🤝 Let's Connect
+## Contribution Activity
 
 <div align="center">
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-prasannapratap.site-3B82F6?style=for-the-badge)](https://www.prasannapratap.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prasanna-pratap-singh-323238318)
-[![X (Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/@pratap_prasanna)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/prasanna_pratap_singh)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/devPrasanna)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prap.sin.25@gmail.com)
-
+  <img src="https://ghchart.rshah.org/2563EB/prasannaPratapSingh" width="100%" alt="Prasanna's GitHub Contributions" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=prasannaPratapSingh&style=flat-square&color=blueviolet" alt="Profile Views" />
+  <img src="https://github-readme-stats.vercel.app/api?username=prasannaPratapSingh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090b&title_color=2563EB&icon_color=2563EB&text_color=e4e4e7" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prasannaPratapSingh&theme=tokyonight&hide_border=true&background=09090b&stroke=27272a&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" height="150" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+## Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-prasannapratap.site-2563EB?style=for-the-badge)](https://www.prasannapratap.site)
+[![Remora](https://img.shields.io/badge/Remora-labnode.space-09090b?style=for-the-badge)](https://labnode.space)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasanna-pratap-singh-323238318/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pratap_prasanna)
+[![Email](https://img.shields.io/badge/Email-prap.sin.25%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prap.sin.25@gmail.com)
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=prasannaPratapSingh&style=flat-square&color=blue" alt="Profile Views" />
 </div>
 
 ---
 
 <div align="center">
-  <i>"Stream. Transcode. Scale."</i> 🎬🐳
+  <i>Distributed Systems, Vector Infrastructure, and Cloud Engineering.</i>
   
   <br/>
-  <sub>💼 <a href="https://www.prasannapratap.site">prasannapratap.site</a></sub>
+  <sub>Founder at <a href="https://labnode.space">Remora</a> | <a href="https://www.prasannapratap.site">prasannapratap.site</a></sub>
 </div>
